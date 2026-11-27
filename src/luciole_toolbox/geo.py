@@ -425,7 +425,8 @@ def get_CKM2(cx: float, cy: float, source: CRSType | None = None) -> str | None:
 
 
 def get_CKM2_batch(
-    coords: Iterable[tuple[float, float]], source: CRSType | None = None
+    coords: Iterable[tuple[float, float]],
+    source: CRSType | None = None,
 ) -> list[str | None]:
     """
     Variant of `get_CKM2` that operates on a sequence of (cx, cy) pairs. Each pair
@@ -454,7 +455,8 @@ def get_CNHA(cx: float, cy: float, source: CRSType | None = None) -> str | None:
 
 
 def get_CNHA_batch(
-    coords: Iterable[tuple[float, float]], source: CRSType | None = None
+    coords: Iterable[tuple[float, float]],
+    source: CRSType | None = None,
 ) -> list[str | None]:
     """
     Variant of `get_CNHA` that operates on a sequence of (cx, cy) pairs. Each pair
